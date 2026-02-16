@@ -1,0 +1,23 @@
+body{
+    background-color: black;
+    text-align: center;
+}
+p{
+    color:red
+}
+h1{
+    color:blue
+}
+
+.img1{
+    height:200px;
+    width: 400;
+}
+
+button{
+    background-color: yellow;
+    position: absolute;
+    right: 570px;
+    bottom: 300px;
+    font-size: 30px;
+}
